@@ -67,3 +67,5 @@ export default tseslint.config([
   },
 ])
 ```
+
+-- we give latitute and longitude in request and then as response it give us the weather report
